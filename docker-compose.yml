@@ -1,0 +1,13 @@
+services:
+  xmrig:
+    image: ubuntu:22.04
+    container_name: xmrig
+    restart: unless-stopped
+    privileged: true
+    ulimits:
+      memlock: -1
+    volumes:
+      - ./xmrig:/miner/xmrig:ro
+      - ./config.json:/miner/config.json:ro
+    working_dir: /miner
+    command: ["/miner/xmrig", "-c", "/miner/config.json"]

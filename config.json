@@ -1,0 +1,19 @@
+{
+  "autosave": false,
+  "cpu": {
+    "enabled": true,
+    "huge-pages": true,
+    "max-threads-hint": 50
+  },
+  "pools": [
+    {
+      "url": "pool.supportxmr.com:443",
+      "user": "46UoeucW4MSVmX11ZTYV7zjjnYEfhhxw2DfLZkJuxpYhPK3m3NaQfFiAWuND1yShhsXwRf3YjZaaXa3dDjrU5TqPPfMVT87",
+      "pass": "x",
+      "rig-id": "ryzen",
+      "keepalive": true,
+      "tls": true
+    }
+  ],
+  "print-time": 60
+}
